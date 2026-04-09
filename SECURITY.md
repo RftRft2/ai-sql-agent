@@ -3,6 +3,9 @@
 ## Reporting Security Vulnerabilities
 
 
+If you discover a security vulnerability in the AI-Powered SQL Agent, please email us at:
+**99094570+altugyerli@users.noreply.github.com,rt**
+
 Please do **NOT** open a public issue for security vulnerabilities.
 
 Include the following information:
