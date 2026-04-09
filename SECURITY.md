@@ -2,8 +2,6 @@
 
 ## Reporting Security Vulnerabilities
 
-If you discover a security vulnerability in the AI-Powered SQL Agent, please email us at:
-**99094570+altugyerli@users.noreply.github.com**
 
 Please do **NOT** open a public issue for security vulnerabilities.
 
@@ -70,10 +68,6 @@ This project follows security best practices including:
 - Minimal privilege principle
 - Regular security audits
 
-## Questions?
-
-For security-related questions, please contact:
-**99094570+altugyerli@users.noreply.github.com**
 
 ---
 
